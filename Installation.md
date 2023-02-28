@@ -1,5 +1,7 @@
 ## Windows
 
+You might need to open the `Developer Mode` item in Windows `Settings -> Update & Security`.
+
 ```
 choco install starship
 ```
