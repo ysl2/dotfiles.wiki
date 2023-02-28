@@ -1,5 +1,9 @@
 ## Windows
 
+```
+choco install starship
+```
+
 1. Alacritty
 
     You need to download FiraCode Nerd Font from offical website and install it into `C:\Windows\Fonts`
