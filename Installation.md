@@ -13,3 +13,22 @@ choco install starship
 2. Lf
 
     You need to set system variable `EDITOR` to vim (or any other editor), and link neovide to `notepad.exe` to replace default notepad (optional). Use vim to edit single file by pressing `e` key, and use neovim to edit project by pressing `l` key (I tried to inverse those two behavior but failed, so must be this at least now).
+
+## AI Studio
+
+```bash
+# First enter project:
+cd
+git clone https://gitee.com/ysl2/dotlib.git
+git clone https://gitee.com/ysl2/dotfiles.git
+mv dotfiles/.git git
+ln -s git .git
+ln -s dotlib .dotlib
+~/.dotlib/.Local/bin/lf -config ~/.dotlib/.config/lf/lfrc  # Merge conflict files in $HOME ...
+
+# Restore project:
+cd
+ln -s git .git
+ln -s dotlib .dotlib
+git reset --hard HEAD
+```
