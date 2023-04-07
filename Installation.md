@@ -21,14 +21,15 @@ choco install starship
 cd
 git clone https://gitee.com/ysl2/dotlib.git
 git clone https://gitee.com/ysl2/dotfiles.git
-mv dotfiles/.git git
-ln -s git .git
+mv dotfiles/.git dotfiles_git
+ln -s dotfiles_git .git
 ln -s dotlib .dotlib
 ~/.dotlib/.Local/bin/lf -config ~/.dotlib/.config/lf/lfrc  # Merge conflict files in $HOME ...
+rm -rf dotfiles
 
 # Restore project:
 cd
-ln -s git .git
+ln -s dotfiles_git .git
 ln -s dotlib .dotlib
 git reset --hard HEAD
 ```
