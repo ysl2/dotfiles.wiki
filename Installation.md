@@ -32,4 +32,5 @@ cd
 ln -s dotfiles_git .git
 ln -s dotlib .dotlib
 git reset --hard HEAD
+source ~/.bashrc
 ```
