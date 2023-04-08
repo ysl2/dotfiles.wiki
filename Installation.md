@@ -26,6 +26,7 @@ ln -s dotfiles_git .git
 ln -s dotlib .dotlib
 ~/.dotlib/.Local/bin/lf -config ~/.dotlib/.config/lf/lfrc  # Merge conflict files in $HOME ...
 rm -rf dotfiles
+source ~/.bashrc
 
 # Restore project:
 cd
