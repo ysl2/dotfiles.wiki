@@ -24,7 +24,8 @@ git clone https://gitee.com/ysl2/dotfiles.git
 mv dotfiles/.git dotfiles_git
 ln -s dotfiles_git .git
 ln -s dotlib .dotlib
-~/.dotlib/.Local/bin/lf -config ~/.dotlib/.config/lf/lfrc  # Merge conflict files in $HOME ...
+~/.scripts/localbin.sh lf
+~/.Local/bin/lf -config ~/.dotlib/.config/lf/lfrc  # Merge conflict files in $HOME ...
 rm -rf dotfiles
 source ~/.bashrc
 
